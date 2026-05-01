@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+oakd-env/
+
+# Model weights — too big and easily redownloaded
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+*.pt
+
+# Demo output
+snapshots/
+*.png
+!docs/screenshot.png
+
+# DepthAI cache and crash dumps
+.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Misc
+*.log
+*.bak
